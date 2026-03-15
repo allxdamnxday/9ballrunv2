@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pool-bg: #0d1110;
+  --color-pool-rail: #3d2010;
+  --color-pool-felt: #1a5c2a;
+  --color-pool-accent: #7ecf82;
+  --color-pool-text: #e8f0e9;
+  --color-pool-muted: #5a7a5c;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-pool-bg);
+  color: var(--color-pool-text);
+  font-family: var(--font-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
